@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node-version: [22, 24]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+      - name: Run zero-install source TypeScript tests
+        run: npm test
+      - name: Strict typecheck, verify dist freshness, and test packed consumer install
+        run: |
+          npm install --no-audit --no-fund
+          npm run verify
+          git diff --exit-code dist/
+          PKG=$(npm pack --silent)
+          TMP=$(mktemp -d)
+          (cd "$TMP" && npm init -y >/dev/null && npm pkg set type=module && npm install --no-audit --no-fund "$GITHUB_WORKSPACE/$PKG")
+          (cd "$TMP" && node -e "import('@blenderapi/render-labs/bvh-sah').then(m => { if (typeof m.buildBvh !== 'function') process.exit(1); })")
+          "$TMP/node_modules/.bin/inspect-3d" --sample ply-splat --json | node -e "const d = JSON.parse(require('node:fs').readFileSync(0,'utf8')); if (d.kind !== 'ply') process.exit(1);"
+          TMP_G=$(mktemp -d)
+          npm install -g --no-audit --no-fund --prefix "$TMP_G" "git+file://$GITHUB_WORKSPACE"
+          "$TMP_G/bin/inspect-3d" --sample ply-splat --json | node -e "const d = JSON.parse(require('node:fs').readFileSync(0,'utf8')); if (d.kind !== 'ply') process.exit(1);"
+          rm -rf "$TMP" "$TMP_G" "$PKG"

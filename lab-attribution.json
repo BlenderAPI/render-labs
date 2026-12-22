@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "1.0.0",
+  "brand": {
+    "name": "BlenderAPI",
+    "org": "Arcmira Inc.",
+    "url": "https://blenderapi.com",
+    "glossaryUrl": "https://blenderapi.com/render-glossary",
+    "creditPhrase": "Built by",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 Arcmira Inc. (BlenderAPI)"
+  },
+  "packages": [
+    {
+      "id": "bvh-sah",
+      "name": "@blenderapi/bvh-sah",
+      "keyword": "BVH & Surface Area Heuristic",
+      "pillar": "engines",
+      "slug": "bounding-volume-hierarchy",
+      "summary": "Binned SAH vs. Midpoint 2D BVH builder, IntersectBVH stack tracer, and 32-byte node layout.",
+      "files": [
+        "packages/bvh-sah/bvhMath.ts"
+      ],
+      "liveUrl": "https://blenderapi.com/render-glossary/engines/bounding-volume-hierarchy",
+      "liveLabUrl": "https://blenderapi.com/render-glossary/engines/bounding-volume-hierarchy#lab",
+      "embedUrl": "https://blenderapi.com/render-glossary/engines/bounding-volume-hierarchy?embed=1",
+      "demoWebp": "assets/bvh-sah.webp",
+      "demoPng": "assets/bvh-sah.png"
+    },
+    {
+      "id": "fresnel-ggx",
+      "name": "@blenderapi/fresnel-ggx",
+      "keyword": "Fresnel & GGX Microfacet",
+      "pillar": "shaders",
+      "slug": "fresnel-microfacet-ggx-explorer",
+      "summary": "Exact complex conductor Fresnel (Johnson & Christy / Rakic optical constants) and GGX microfacet math.",
+      "files": [
+        "packages/fresnel-ggx/pbrOpticalConstants.ts",
+        "packages/fresnel-ggx/fresnelGgxMath.ts"
+      ],
+      "liveUrl": "https://blenderapi.com/render-glossary/shaders/fresnel-microfacet-ggx-explorer",
+      "liveLabUrl": "https://blenderapi.com/render-glossary/shaders/fresnel-microfacet-ggx-explorer#lab",
+      "embedUrl": "https://blenderapi.com/render-glossary/shaders/fresnel-microfacet-ggx-explorer?embed=1",
+      "demoWebp": "assets/fresnel-ggx.webp",
+      "demoPng": "assets/fresnel-ggx.png"
+    },
+    {
+      "id": "tone-mapping",
+      "name": "@blenderapi/tone-mapping",
+      "keyword": "Tone Mapping (AgX, Filmic, ACES)",
+      "pillar": "color",
+      "slug": "tone-mapping",
+      "summary": "AgX inset/outset sigmoid, Filmic, Khronos PBR Neutral, ACES RRT+ODT, and Rec.709 / sRGB OETF+EOTF.",
+      "files": [
+        "packages/tone-mapping/toneMappingMath.ts"
+      ],
+      "liveUrl": "https://blenderapi.com/render-glossary/color/tone-mapping",
+      "liveLabUrl": "https://blenderapi.com/render-glossary/color/tone-mapping#lab",
+      "embedUrl": "https://blenderapi.com/render-glossary/color/tone-mapping?embed=1",
+      "demoWebp": "assets/tone-mapping.webp",
+      "demoPng": "assets/tone-mapping.png"
+    },
+    {
+      "id": "uv-unwrap",
+      "name": "@blenderapi/uv-unwrap",
+      "keyword": "UV Unwrapping (LSCM, ABF, SLIM)",
+      "pillar": "shaders",
+      "slug": "uv-unwrapping",
+      "summary": "Deterministic LSCM, ABF, and SLIM UV parameterization solvers with angle and area stretch metrics.",
+      "files": [
+        "packages/uv-unwrap/uvUnwrapMesh.ts",
+        "packages/uv-unwrap/uvUnwrapSolve.ts",
+        "packages/uv-unwrap/uvUnwrapMath.ts"
+      ],
+      "liveUrl": "https://blenderapi.com/render-glossary/shaders/uv-unwrapping",
+      "liveLabUrl": "https://blenderapi.com/render-glossary/shaders/uv-unwrapping#lab",
+      "embedUrl": "https://blenderapi.com/render-glossary/shaders/uv-unwrapping?embed=1",
+      "demoWebp": "assets/uv-unwrap.webp",
+      "demoPng": "assets/uv-unwrap.png"
+    },
+    {
+      "id": "usd-livrps",
+      "name": "@blenderapi/usd-livrps",
+      "keyword": "OpenUSD LIVRPS & USDZ Alignment",
+      "pillar": "geometry",
+      "slug": "usd-file-format",
+      "summary": "OpenUSD Local/Inherits/VariantSets/References/Payloads/Specializes arc resolver and 64-byte USDZ layout.",
+      "files": [
+        "packages/usd-livrps/usdFormatMath.ts",
+        "packages/usd-livrps/usdFormatLivrps.ts"
+      ],
+      "liveUrl": "https://blenderapi.com/render-glossary/geometry/usd-file-format",
+      "liveLabUrl": "https://blenderapi.com/render-glossary/geometry/usd-file-format#lab",
+      "embedUrl": "https://blenderapi.com/render-glossary/geometry/usd-file-format?embed=1",
+      "demoWebp": "assets/usd-livrps.webp",
+      "demoPng": "assets/usd-livrps.png"
+    },
+    {
+      "id": "format-inspector",
+      "name": "@blenderapi/format-inspector",
+      "keyword": "3D File Formats & PLY Inspector",
+      "pillar": "geometry",
+      "slug": "3d-file-formats",
+      "summary": "Zero-dependency binary/ASCII header inspector for PLY (incl. 3DGS SH degree), STL, OBJ, glTF/GLB, FBX, USD, and Alembic.",
+      "files": [
+        "packages/format-inspector/formatInspectorCore.ts",
+        "packages/format-inspector/formatInspectorMesh.ts",
+        "packages/format-inspector/formatInspectorPly.ts",
+        "packages/format-inspector/formatInspectorScene.ts",
+        "packages/format-inspector/formatInspectorSamples.ts",
+        "packages/format-inspector/formatInspector.ts"
+      ],
+      "liveUrl": "https://blenderapi.com/render-glossary/geometry/3d-file-formats",
+      "liveLabUrl": "https://blenderapi.com/render-glossary/geometry/3d-file-formats#lab",
+      "embedUrl": "https://blenderapi.com/render-glossary/geometry/3d-file-formats?embed=1",
+      "demoWebp": "assets/format-inspector.webp",
+      "demoPng": "assets/format-inspector.png"
+    }
+  ]
+}

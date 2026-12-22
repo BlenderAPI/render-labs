@@ -1,0 +1,80 @@
+{
+  "name": "@blenderapi/render-labs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Zero-dependency TypeScript graphics math kernels, UV solvers, OpenUSD LIVRPS, and 3D file header inspection tools built by BlenderAPI.",
+  "homepage": "https://blenderapi.com/render-glossary",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BlenderAPI/render-labs.git"
+  },
+  "keywords": [
+    "blender",
+    "bvh",
+    "sah",
+    "fresnel",
+    "ggx",
+    "agx",
+    "tone-mapping",
+    "uv-unwrapping",
+    "lscm",
+    "openusd",
+    "usdz",
+    "ply",
+    "3dgs",
+    "gaussian-splatting",
+    "gltf"
+  ],
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "exports": {
+    "./bvh-sah": {
+      "types": "./dist/bvh-sah/index.d.ts",
+      "import": "./dist/bvh-sah/index.js"
+    },
+    "./fresnel-ggx": {
+      "types": "./dist/fresnel-ggx/index.d.ts",
+      "import": "./dist/fresnel-ggx/index.js"
+    },
+    "./tone-mapping": {
+      "types": "./dist/tone-mapping/index.d.ts",
+      "import": "./dist/tone-mapping/index.js"
+    },
+    "./uv-unwrap": {
+      "types": "./dist/uv-unwrap/index.d.ts",
+      "import": "./dist/uv-unwrap/index.js"
+    },
+    "./usd-livrps": {
+      "types": "./dist/usd-livrps/index.d.ts",
+      "import": "./dist/usd-livrps/index.js"
+    },
+    "./format-inspector": {
+      "types": "./dist/format-inspector/index.d.ts",
+      "import": "./dist/format-inspector/index.js"
+    }
+  },
+  "bin": {
+    "inspect-3d": "./dist/format-inspector/cli.js"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build:dist": "node scripts/build-dist.mjs",
+    "test": "node --test test/*.test.ts",
+    "verify": "npm run typecheck && npm run build:dist && npm test",
+    "inspect-3d": "node packages/format-inspector/cli.ts"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.8.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
