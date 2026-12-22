@@ -1,5 +1,9 @@
 # BlenderAPI Render Labs
 
+[![npm version](https://img.shields.io/npm/v/%40blenderapi%2Frender-labs)](https://www.npmjs.com/package/@blenderapi/render-labs)
+[![CI](https://github.com/BlenderAPI/render-labs/actions/workflows/ci.yml/badge.svg)](https://github.com/BlenderAPI/render-labs/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/BlenderAPI/render-labs/blob/main/LICENSE)
+
 Zero-dependency TypeScript math kernels, UV solvers, OpenUSD composition evaluators, and binary 3D format parsers extracted directly from the interactive browser tools on [blenderapi.com/render-glossary](https://blenderapi.com/render-glossary).
 
 Built by **[BlenderAPI](https://blenderapi.com)** · [Explore all 50 render guides & browser labs](https://blenderapi.com/render-glossary)
