@@ -10,12 +10,12 @@ Built by **[BlenderAPI](https://blenderapi.com)** · [Explore all 50 render guid
 
 | Package | What It Computes | Live Interactive Browser Lab |
 | --- | --- | --- |
-| [`bvh-sah`](./packages/bvh-sah) | Binned SAH vs. Midpoint 2D BVH builder, IntersectBVH stack tracer, and 32-byte node layout. | [Open live lab ->](https://blenderapi.com/render-glossary/engines/bounding-volume-hierarchy#lab) |
-| [`fresnel-ggx`](./packages/fresnel-ggx) | Exact complex conductor Fresnel (Johnson & Christy / Rakic optical constants) and GGX microfacet math. | [Open live lab ->](https://blenderapi.com/render-glossary/shaders/fresnel-microfacet-ggx-explorer#lab) |
-| [`tone-mapping`](./packages/tone-mapping) | AgX inset/outset sigmoid, Filmic, Khronos PBR Neutral, ACES RRT+ODT, and Rec.709 / sRGB OETF+EOTF. | [Open live lab ->](https://blenderapi.com/render-glossary/color/tone-mapping#lab) |
-| [`uv-unwrap`](./packages/uv-unwrap) | Deterministic LSCM, ABF, and SLIM UV parameterization solvers with angle and area stretch metrics. | [Open live lab ->](https://blenderapi.com/render-glossary/shaders/uv-unwrapping#lab) |
-| [`usd-livrps`](./packages/usd-livrps) | OpenUSD Local/Inherits/VariantSets/References/Payloads/Specializes arc resolver and 64-byte USDZ layout. | [Open live lab ->](https://blenderapi.com/render-glossary/geometry/usd-file-format#lab) |
-| [`format-inspector`](./packages/format-inspector) | Zero-dependency binary/ASCII header inspector for PLY (incl. 3DGS SH degree), STL, OBJ, glTF/GLB, FBX, USD, and Alembic. | [Open live lab ->](https://blenderapi.com/render-glossary/geometry/3d-file-formats#lab) |
+| [`@blenderapi/render-labs/bvh-sah`](https://github.com/BlenderAPI/render-labs/tree/main/packages/bvh-sah) | Binned SAH vs. Midpoint 2D BVH builder, IntersectBVH stack tracer, and 32-byte node layout. | [Open live lab ->](https://blenderapi.com/render-glossary/engines/bounding-volume-hierarchy#lab) |
+| [`@blenderapi/render-labs/fresnel-ggx`](https://github.com/BlenderAPI/render-labs/tree/main/packages/fresnel-ggx) | Exact complex conductor Fresnel (Johnson & Christy / Rakic optical constants) and GGX microfacet math. | [Open live lab ->](https://blenderapi.com/render-glossary/shaders/fresnel-microfacet-ggx-explorer#lab) |
+| [`@blenderapi/render-labs/tone-mapping`](https://github.com/BlenderAPI/render-labs/tree/main/packages/tone-mapping) | AgX inset/outset sigmoid, Filmic, Khronos PBR Neutral, ACES RRT+ODT, and Rec.709 / sRGB OETF+EOTF. | [Open live lab ->](https://blenderapi.com/render-glossary/color/tone-mapping#lab) |
+| [`@blenderapi/render-labs/uv-unwrap`](https://github.com/BlenderAPI/render-labs/tree/main/packages/uv-unwrap) | Deterministic LSCM, ABF, and SLIM UV parameterization solvers with angle and area stretch metrics. | [Open live lab ->](https://blenderapi.com/render-glossary/shaders/uv-unwrapping#lab) |
+| [`@blenderapi/render-labs/usd-livrps`](https://github.com/BlenderAPI/render-labs/tree/main/packages/usd-livrps) | OpenUSD Local/Inherits/VariantSets/References/Payloads/Specializes arc resolver and 64-byte USDZ layout. | [Open live lab ->](https://blenderapi.com/render-glossary/geometry/usd-file-format#lab) |
+| [`@blenderapi/render-labs/format-inspector`](https://github.com/BlenderAPI/render-labs/tree/main/packages/format-inspector) | Zero-dependency binary/ASCII header inspector for PLY (incl. 3DGS SH degree), STL, OBJ, glTF/GLB, FBX, USD, and Alembic. | [Open live lab ->](https://blenderapi.com/render-glossary/geometry/3d-file-formats#lab) |
 
 ---
 
@@ -23,43 +23,62 @@ Built by **[BlenderAPI](https://blenderapi.com)** · [Explore all 50 render guid
 
 | BVH SAH vs. Midpoint | Tone Mapping (AgX vs. Standard) |
 | :---: | :---: |
-| [![BVH SAH Demo](./assets/bvh-sah.webp)](https://blenderapi.com/render-glossary/engines/bounding-volume-hierarchy#lab)<br/>[BVH & SAH writeup & lab](https://blenderapi.com/render-glossary/engines/bounding-volume-hierarchy#lab) · **[BlenderAPI](https://blenderapi.com)** | [![Tone Mapping AgX Demo](./assets/tone-mapping.webp)](https://blenderapi.com/render-glossary/color/tone-mapping#lab)<br/>[Tone Mapping writeup & lab](https://blenderapi.com/render-glossary/color/tone-mapping#lab) · **[BlenderAPI](https://blenderapi.com)** |
+| [![BVH SAH Demo](https://raw.githubusercontent.com/BlenderAPI/render-labs/main/assets/bvh-sah.webp)](https://blenderapi.com/render-glossary/engines/bounding-volume-hierarchy#lab)<br/>[BVH & SAH writeup & lab](https://blenderapi.com/render-glossary/engines/bounding-volume-hierarchy#lab) · **[BlenderAPI](https://blenderapi.com)** | [![Tone Mapping AgX Demo](https://raw.githubusercontent.com/BlenderAPI/render-labs/main/assets/tone-mapping.webp)](https://blenderapi.com/render-glossary/color/tone-mapping#lab)<br/>[Tone Mapping writeup & lab](https://blenderapi.com/render-glossary/color/tone-mapping#lab) · **[BlenderAPI](https://blenderapi.com)** |
 
 | Fresnel & GGX Microfacet | UV Unwrapping (LSCM / ABF / SLIM) |
 | :---: | :---: |
-| [![Fresnel GGX Demo](./assets/fresnel-ggx.webp)](https://blenderapi.com/render-glossary/shaders/fresnel-microfacet-ggx-explorer#lab)<br/>[Fresnel & GGX writeup & lab](https://blenderapi.com/render-glossary/shaders/fresnel-microfacet-ggx-explorer#lab) · **[BlenderAPI](https://blenderapi.com)** | [![UV Unwrap Demo](./assets/uv-unwrap.webp)](https://blenderapi.com/render-glossary/shaders/uv-unwrapping#lab)<br/>[UV Unwrapping writeup & lab](https://blenderapi.com/render-glossary/shaders/uv-unwrapping#lab) · **[BlenderAPI](https://blenderapi.com)** |
+| [![Fresnel GGX Demo](https://raw.githubusercontent.com/BlenderAPI/render-labs/main/assets/fresnel-ggx.webp)](https://blenderapi.com/render-glossary/shaders/fresnel-microfacet-ggx-explorer#lab)<br/>[Fresnel & GGX writeup & lab](https://blenderapi.com/render-glossary/shaders/fresnel-microfacet-ggx-explorer#lab) · **[BlenderAPI](https://blenderapi.com)** | [![UV Unwrap Demo](https://raw.githubusercontent.com/BlenderAPI/render-labs/main/assets/uv-unwrap.webp)](https://blenderapi.com/render-glossary/shaders/uv-unwrapping#lab)<br/>[UV Unwrapping writeup & lab](https://blenderapi.com/render-glossary/shaders/uv-unwrapping#lab) · **[BlenderAPI](https://blenderapi.com)** |
 
 | OpenUSD LIVRPS Composition | 3D File Format & PLY/3DGS Inspector |
 | :---: | :---: |
-| [![OpenUSD LIVRPS Demo](./assets/usd-livrps.webp)](https://blenderapi.com/render-glossary/geometry/usd-file-format#lab)<br/>[OpenUSD writeup & lab](https://blenderapi.com/render-glossary/geometry/usd-file-format#lab) · **[BlenderAPI](https://blenderapi.com)** | [![3D Format Inspector Demo](./assets/format-inspector.webp)](https://blenderapi.com/render-glossary/geometry/3d-file-formats#lab)<br/>[3D File Formats writeup & lab](https://blenderapi.com/render-glossary/geometry/3d-file-formats#lab) · **[BlenderAPI](https://blenderapi.com)** |
+| [![OpenUSD LIVRPS Demo](https://raw.githubusercontent.com/BlenderAPI/render-labs/main/assets/usd-livrps.webp)](https://blenderapi.com/render-glossary/geometry/usd-file-format#lab)<br/>[OpenUSD writeup & lab](https://blenderapi.com/render-glossary/geometry/usd-file-format#lab) · **[BlenderAPI](https://blenderapi.com)** | [![3D Format Inspector Demo](https://raw.githubusercontent.com/BlenderAPI/render-labs/main/assets/format-inspector.webp)](https://blenderapi.com/render-glossary/geometry/3d-file-formats#lab)<br/>[3D File Formats writeup & lab](https://blenderapi.com/render-glossary/geometry/3d-file-formats#lab) · **[BlenderAPI](https://blenderapi.com)** |
 
 ---
 
 ## Quickstart
 
-Install globally from GitHub (pre-built zero-dependency ESM in `dist/`, zero install scripts, works on Node 20 / 22 / 24):
+### CLI (`inspect-3d`, Node 20 / 22 / 24, zero dependencies, zero install scripts)
 
 ```bash
-npm install -g github:BlenderAPI/render-labs
+# Install globally from npm
+npm install -g @blenderapi/render-labs
 inspect-3d --sample ply-splat
 inspect-3d ./scan.ply --json
+
+# Or run directly via npx without installing
+npx --package=@blenderapi/render-labs inspect-3d --sample ply-splat
 ```
 
-Or clone and run directly on Node 22.18+ / 24+ with zero installs:
+### TypeScript / ESM Library
+
+```bash
+npm install @blenderapi/render-labs
+```
+
+```ts
+import { SCENES, buildBvh } from '@blenderapi/render-labs/bvh-sah'
+import { getToneOperator } from '@blenderapi/render-labs/tone-mapping'
+import { INSPECTOR_SAMPLES, inspectBytes } from '@blenderapi/render-labs/format-inspector'
+
+const bvh = buildBvh(SCENES.clustered, 'sah', 8, 'surface3d')
+const agxOut: [number, number, number] = [0, 0, 0]
+getToneOperator('agx').curve(1, 1, 1, agxOut)
+const sample = INSPECTOR_SAMPLES.find((s) => s.id === 'ply-splat')!
+const bytes = sample.build()
+const report = inspectBytes(bytes, bytes.length, sample.fileName)
+console.log({ bvhNodes: bvh.nodes.length, agxOut, format: report.kind })
+```
+
+### Clone & Run Source Tests (Zero Installs on Node 22.18+ / 24+)
 
 ```bash
 git clone https://github.com/BlenderAPI/render-labs.git
 cd render-labs
-
-# Run full invariant, differential, fuzz, CLI, and README doctest suite
 npm test
-
-# Inspect a 3D Gaussian Splatting PLY header (or pass any local .ply/.glb/.stl/.fbx/.usd)
-node packages/format-inspector/cli.ts --sample ply-splat
 node packages/format-inspector/cli.ts --sample ply-splat --json
 ```
 
 ## License & Attribution
 
-All packages in this repository are released under the [MIT License](./LICENSE).
-Copyright (c) 2026 [Arcmira Inc.](https://arcmira.com) ([BlenderAPI](https://blenderapi.com)). Third-party mathematical constants and optical datasets (BakingLab `ACES.hlsl`, Minimal AgX, and `refractiveindex.info` CC0 1.0) are credited in [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md).
+All packages in this repository are released under the [MIT License](https://github.com/BlenderAPI/render-labs/blob/main/LICENSE).
+Copyright (c) 2026 [Arcmira Inc.](https://arcmira.com) ([BlenderAPI](https://blenderapi.com)). Third-party mathematical constants and optical datasets (BakingLab `ACES.hlsl`, Minimal AgX, and `refractiveindex.info` CC0 1.0) are credited in [`THIRD_PARTY_NOTICES.md`](https://github.com/BlenderAPI/render-labs/blob/main/THIRD_PARTY_NOTICES.md).

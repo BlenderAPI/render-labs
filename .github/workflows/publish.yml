@@ -1,0 +1,37 @@
+name: Publish to npm
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          registry-url: 'https://registry.npmjs.org'
+      - name: Ensure npm >= 11.5.1 for OIDC Trusted Publishing
+        run: npm install -g npm@latest
+      - name: Verify package, dist freshness, and version tag parity
+        run: |
+          npm install --no-audit --no-fund
+          npm run verify
+          git diff --exit-code dist/
+          if [[ "${GITHUB_REF_TYPE:-}" == "tag" ]]; then
+            PKG_VER=$(node -p "require('./package.json').version")
+            if [[ "${GITHUB_REF_NAME}" != "v${PKG_VER}" ]]; then
+              echo "Tag ${GITHUB_REF_NAME} does not match package.json version v${PKG_VER}" >&2
+              exit 1
+            fi
+          fi
+      - name: Publish @blenderapi/render-labs with OIDC provenance
+        run: npm publish --provenance --access public

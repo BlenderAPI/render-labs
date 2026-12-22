@@ -1,14 +1,19 @@
 {
   "name": "@blenderapi/render-labs",
   "version": "0.1.0",
-  "private": true,
   "type": "module",
   "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "Zero-dependency TypeScript graphics math kernels, UV solvers, OpenUSD LIVRPS, and 3D file header inspection tools built by BlenderAPI.",
   "homepage": "https://blenderapi.com/render-glossary",
   "repository": {
     "type": "git",
     "url": "https://github.com/BlenderAPI/render-labs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/BlenderAPI/render-labs/issues"
   },
   "keywords": [
     "blender",
